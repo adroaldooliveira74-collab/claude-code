@@ -5,7 +5,10 @@
   "main": "electron/main.js",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win nsis portable --publish never",
+    "dist:linux": "electron-builder --linux AppImage --publish never",
+    "apk": "bash build/build-apk.sh"
   },
   "build": {
     "appId": "br.com.urbanclin.peritolaudo",
